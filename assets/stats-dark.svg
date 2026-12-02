@@ -31,15 +31,15 @@
     <style>
       @keyframes ringSweep-dark {
         from { stroke-dashoffset: 238.76; }
-        to { stroke-dashoffset: 37.72; }
+        to { stroke-dashoffset: 37.53; }
       }
       .ring-progress-dark {
         stroke-dasharray: 238.76;
-        stroke-dashoffset: 37.72;
+        stroke-dashoffset: 37.53;
         animation: ringSweep-dark 1.1s cubic-bezier(0.22, 1, 0.36, 1) forwards;
       }
       @media (prefers-reduced-motion: reduce) {
-        .ring-progress-dark { animation: none; stroke-dashoffset: 37.72; }
+        .ring-progress-dark { animation: none; stroke-dashoffset: 37.53; }
       }
     </style>
   </defs>
@@ -61,7 +61,7 @@
   <g transform="translate(20, 58)">
     <g transform="scale(0.62)"><path d="M13 2L4.5 13.5H11.5L10.5 22L19.5 10.5H12.5L13 2Z" fill="none" stroke="#61DAFB" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></g>
     <text x="22" y="11" font-family="'Plus Jakarta Sans', 'SF Pro Text', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.8" font-weight="500" fill="#94A3B8">Contributions (12m)</text>
-    <text x="270" y="11" text-anchor="end" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="12.2" font-weight="700" fill="#F8FAFC">2,105</text>
+    <text x="270" y="11" text-anchor="end" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace" font-size="12.2" font-weight="700" fill="#F8FAFC">2,107</text>
   </g>
   <g transform="translate(20, 83)">
     <g transform="scale(0.62)"><circle cx="18" cy="18" r="2.5" fill="none" stroke="#38BDF8" stroke-width="1.9"/><circle cx="6" cy="6" r="2.5" fill="none" stroke="#38BDF8" stroke-width="1.9"/><path d="M13 6H16.5C17.3 6 18 6.7 18 7.5V15.5M6 8.5V21" fill="none" stroke="#38BDF8" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></g>
